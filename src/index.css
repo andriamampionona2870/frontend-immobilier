@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+
+body {
+    /* Ajout de cette ligne pour garantir que le fond est sombre */
+    background-color: #1a202c; /* La couleur de bg-gray-900 par défaut */
+    margin: 0; 
+    padding: 0;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradientShift 10s ease infinite;
+}
+@keyframes slideUp {
+  0% {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideUp {
+  animation: slideUp 1.2s ease-out forwards;
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(10%); }
+  50%  { transform: translateX(-10%); }
+  100% { transform: translateX(10%); }
+}
+
+.animate-marquee {
+  display: inline-block;
+  animation: marquee 4s ease-in-out infinite;
+}
+
